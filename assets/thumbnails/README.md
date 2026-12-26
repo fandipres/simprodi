@@ -14,7 +14,7 @@ panel admin.**
    tanpa kelihatan bedanya). Kalau browser yang dipakai admin ternyata
    tidak mendukung WebP, tool ini otomatis mengunduh PNG sebagai gantinya
    - perhatikan ekstensi file yang benar-benar terunduh.
-2. Buka folder ini di github.com (repo `fandipres/simprodi`, harus sudah
+2. Buka folder ini di github.com (repo `fandipres/simprodi-gas`, harus sudah
    diundang sebagai kolaborator).
 3. Klik tombol "Add file" > "Upload files".
 4. Seret file hasil unduhan ke sana. **Ganti nama filenya jadi kode

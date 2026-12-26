@@ -1,8 +1,8 @@
-# 🎓 SIMPRODI (Study Program Information System)
+# SIMPRODI
 
-A bilingual (Indonesian/English) public portal for an Informatics Engineering study program. Students can look up their academic achievements, take a specialization-track quiz, and browse a gallery of student-built projects - all from a single, no-login static site.
+SIMPRODI (Study Program Information System) is a bilingual (Indonesian/English) public portal for an Informatics Engineering study program. Students can look up their academic achievements, take a specialization-track quiz, and browse a gallery of student-built projects - all from a single, no-login static site.
 
-## ✨ Key Features
+## Features
 
 * **Achievement Lookup:** Search MBKM, Prestasi (awards), and Sertifikasi (certification) records by NIM or name.
 * **Follow a NIM:** A no-login, browser-local bookmark for a student record - flags when new achievements are recorded since it was last viewed, without needing an account.
@@ -17,7 +17,7 @@ A bilingual (Indonesian/English) public portal for an Informatics Engineering st
 * **Light/Dark Theme:** A manual toggle between light and dark mode, remembered per device.
 * **Shareable Clean URLs:** Each main section (`/portofolio/`, `/showcase/`, `/specialization/`, `/statistic/`, `/student-guide/`, `/lecturers/`) is a real, directly linkable page, on top of the existing per-record deep links (`?nim=`, `?kode=`).
 
-## 💻 Application Preview
+## Preview
 
 ![Home Page](./previews/home-page.png)
 *Home page.*
@@ -34,9 +34,7 @@ A bilingual (Indonesian/English) public portal for an Informatics Engineering st
 ![Student Showcase Page](./previews/student-showcase-page.png)
 *Student project showcase gallery.*
 
-## 🛠️ Tech Stack
-
-The main technologies used in this project include:
+## Tech Stack
 
 * **Frontend:**
     * HTML5
@@ -49,14 +47,14 @@ The main technologies used in this project include:
 
 *This repository only contains the static frontend. It communicates with a Google Apps Script backend API for all data - the backend project itself lives in a separate, private repository and is not included here.*
 
-## ⚙️ Installation & Setup
+## Getting Started
 
 This site is auto-published from a private main repository whenever its `docs/` folder changes, so it isn't meant to be run standalone. To preview the frontend locally:
 
 1.  **Clone this repository:**
     ```bash
-    git clone https://github.com/fandipres/simprodi-public.git
-    cd simprodi-public
+    git clone https://github.com/fandipres/simprodi.git
+    cd simprodi
     ```
 
 2.  **Run the application:**
@@ -70,11 +68,11 @@ This site is auto-published from a private main repository whenever its `docs/` 
 
 3.  The static UI will load, but features that fetch or submit data (achievement lookup, the showcase, etc.) require a valid Google Apps Script backend URL configured in `assets/app.js`, which is not part of this repository.
 
-## 🔗 Links
+## Links
 
-* **Live Demo:** [simprodi.fandipres.my.id](https://simprodi.fandipres.my.id)
-* **Repository:** [github.com/fandipres/simprodi-public](https://github.com/fandipres/simprodi-public)
+* **Website:** [simprodi.fandipres.my.id](https://simprodi.fandipres.my.id)
+* **Repository:** [github.com/fandipres/simprodi](https://github.com/fandipres/simprodi)
 
-## 📄 License
+## License
 
 This is the public-facing site of an internal academic information system for an Informatics Engineering study program. Contact the project owner regarding usage or distribution.
